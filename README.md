@@ -1,16 +1,24 @@
-## Hi there 👋
+# Bonjour, moi c'est Marvin 👋
 
-<!--
-**marvindegrenne/marvindegrenne** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Administrateur systèmes, réseaux et cybersécurité, diplômé d'un Master en cybersécurité et réseaux.
 
-Here are some ideas to get you started:
+Je m'intéresse particulièrement à la conception, au déploiement et à la sécurisation d'infrastructures informatiques.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Domaines d'intérêt
+
+- 🔐 Cybersécurité et sécurisation des infrastructures
+- 🌐 Administration réseaux et VLAN
+- 🖥️ Administration Linux et Windows
+- 📦 Virtualisation Proxmox
+- 🔑 Gestion des accès et bastions d'administration
+- 🛡️ Pare-feu, VPN et supervision
+
+### 🚀 Projets
+
+- **Bastion** — Développement d'un bastion d'administration sécurisé avec Go, SSH et VNC.
+- **Infrastructure Proxmox** — Déploiement et administration d'environnements virtualisés.
+- **Cybersécurité** — Étude et mise en œuvre de mesures de sécurisation des infrastructures.
+
+### 💻 Technologies
+
+`Linux` `Ubuntu` `Proxmox` `Go` `Docker` `Git` `SSH` `VLAN` `VPN` `Fortinet`
